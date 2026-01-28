@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodigy Land Management | Land Clearing & Forestry Mulching MS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --forest-green: #1B4332;
+            --deep-green: #081C15;
+            --accent-green: #2D6A4F;
+            --slate-gray: #212529;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fcfcfc;
+            color: var(--slate-gray);
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .brand-font {
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('https://storage.googleapis.com/msgsndr/bu9sgTrCCAaBYRhv9bY6/media/9356cd1f-af94-46dc-8581-0ffa0d43ce34.png');
+            background-size: cover;
+            background-position: center;
+        }
+        .btn-primary {
+            background-color: var(--forest-green);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: var(--accent-green);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .service-card img {
+            transition: transform 0.5s ease;
+        }
+        .service-card:hover img {
+            transform: scale(1.1);
+        }
+        .reveal { opacity: 0; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <img src="https://storage.googleapis.com/msgsndr/bu9sgTrCCAaBYRhv9bY6/media/38f76759-79c1-418a-9e19-bc74f2d4fe43.png" alt="Prodigy Land Management Logo" class="h-14 w-auto">
+                    <div class="ml-3 text-xl font-800 tracking-tighter text-emerald-900 brand-font hidden sm:block">
+                        PRODIGY<span class="text-gray-500 font-normal ml-1">LAND MGMT</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#services" class="text-sm font-semibold hover:text-emerald-700 transition">SERVICES</a>
+                    <a href="#about" class="text-sm font-semibold hover:text-emerald-700 transition">OUR STORY</a>
+                    <a href="#contact" class="text-sm font-semibold bg-emerald-900 text-white px-5 py-2.5 rounded-sm hover:bg-emerald-800 transition">GET A QUOTE</a>
+                </div>
+                <div class="md:hidden text-emerald-900">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center hero-gradient text-white pt-20">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-7xl font-800 mb-6 reveal">Clearing the way for <span class="text-emerald-400">your future.</span></h1>
+            <p class="text-xl md:text-2xl mb-10 text-gray-100 max-w-3xl mx-auto reveal drop-shadow-lg">Professional Forestry Mulching & Land Services in South Mississippi. Family-Owned, Owner-Operated, Quality-Driven.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center reveal">
+                <a href="#contact" class="btn-primary text-white px-8 py-4 rounded-sm font-bold text-lg">FREE ESTIMATE</a>
+                <a href="#services" class="bg-black/30 backdrop-blur-md border border-white/20 px-8 py-4 rounded-sm font-bold text-lg hover:bg-black/50 transition">OUR SERVICES</a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </div>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-emerald-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 flex flex-wrap justify-around text-center gap-8">
+            <div>
+                <div class="text-4xl font-800 brand-font">5+ YRS</div>
+                <div class="text-sm opacity-80 uppercase tracking-widest">Experience</div>
+            </div>
+            <div>
+                <div class="text-4xl font-800 brand-font">100%</div>
+                <div class="text-sm opacity-80 uppercase tracking-widest">Owner Operated</div>
+            </div>
+            <div>
+                <div class="text-4xl font-800 brand-font">MS COAST</div>
+                <div class="text-sm opacity-80 uppercase tracking-widest">Jackson to Gulf</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-800 text-emerald-950 mb-4">Core Services</h2>
+                <div class="w-20 h-1.5 bg-emerald-600 mx-auto"></div>
+                <p class="mt-6 text-gray-600 max-w-2xl mx-auto">Our bread and butter is transforming overgrown properties into usable land with precision and efficiency.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card group bg-white overflow-hidden shadow-lg reveal">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://storage.googleapis.com/msgsndr/bu9sgTrCCAaBYRhv9bY6/media/499ee825-29b8-4432-9d45-6e01d210467f.png" alt="Pond Forestry Mulching" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-emerald-900/10 group-hover:bg-transparent transition"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-800 mb-2 text-emerald-950">Forestry Mulching</h3>
+                        <p class="text-gray-600 text-sm">Efficiently clear underbrush and small trees while leaving nutrient-rich mulch behind.</p>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card group bg-white overflow-hidden shadow-lg reveal">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://storage.googleapis.com/msgsndr/bu9sgTrCCAaBYRhv9bY6/media/bf0083f6-3b6d-4867-9c7f-bfeb3f97db9e.png" alt="Tree Service Machine" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-800 mb-2 text-emerald-950">Tree Service</h3>
+                        <p class="text-gray-600 text-sm">Professional tree removal and maintenance to keep your property safe and beautiful.</p>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card group bg-white overflow-hidden shadow-lg reveal">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://storage.googleapis.com/msgsndr/bu9sgTrCCAaBYRhv9bY6/media/2e433ef2-53a9-4701-b342-23e1e4a90310.png" alt="Stump Grinding" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-800 mb-2 text-emerald-950">Stump Grinding</h3>
+                        <p class="text-gray-600 text-sm">Clean up your land by removing unsightly stumps and preparing the area for new growth.</p>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card group bg-white overflow-hidden shadow-lg reveal">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://storage.googleapis.com/msgsndr/bu9sgTrCCAaBYRhv9bY6/media/4f29926e-b3cf-47b3-aef9-b7948825574f.png" alt="After Job Dirt Work" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-800 mb-2 text-emerald-950">Dirt Work</h3>
+                        <p class="text-gray-600 text-sm">Grading, leveling, and site prep to get your land ready for construction or landscaping.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2 relative reveal">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-emerald-100 -z-10"></div>
+                    <img src="https://storage.googleapis.com/msgsndr/bu9sgTrCCAaBYRhv9bY6/media/f74114c0-4fe7-474f-9db0-6bc3de139988.png" alt="Prodigy Equipment" class="shadow-2xl grayscale hover:grayscale-0 transition duration-700 w-full object-cover rounded-sm">
+                    <div class="absolute -bottom-6 -right-6 bg-emerald-900 text-white p-8 max-w-xs shadow-xl">
+                        <p class="text-sm italic font-light">"We don’t rush jobs or cut corners. We treat every property as if it were our own."</p>
+                        <p class="mt-4 font-bold text-emerald-400 uppercase tracking-tighter">— Hayden Myers</p>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2 reveal">
+                    <h2 class="text-sm font-bold text-emerald-600 mb-2 uppercase tracking-widest">Our Story</h2>
+                    <h2 class="text-4xl font-800 text-emerald-950 mb-6 leading-tight">Rooted in Hard Work & Precision</h2>
+                    <div class="space-y-4 text-gray-600 leading-relaxed">
+                        <p>Prodigy Land Management is a family-owned land services company founded in 2023 by Hayden and Tim Myers. With years of experience working offshore and operating heavy equipment, we bring a deep understanding of hard work, precision, and safety into the land management industry.</p>
+                        <p>What started as a passion for transforming property quickly became a vision—to build a company rooted in quality, integrity, and pride in workmanship. Today, we are committed to delivering reliable, high-quality results on every project.</p>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                            <li class="flex items-center gap-2 font-semibold text-emerald-950">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+                                Family Owned & Operated
+                            </li>
+                            <li class="flex items-center gap-2 font-semibold text-emerald-950">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+                                Perfection-Driven
+                            </li>
+                            <li class="flex items-center gap-2 font-semibold text-emerald-950">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+                                Licensed & Insured
+                            </li>
+                            <li class="flex items-center gap-2 font-semibold text-emerald-950">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+                                Attention to Detail
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Review Highlight -->
+    <section class="py-24 bg-emerald-950 text-white relative">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://storage.googleapis.com/msgsndr/bu9sgTrCCAaBYRhv9bY6/media/4f29926e-b3cf-47b3-aef9-b7948825574f.png')] bg-fixed bg-cover bg-center"></div>
+        <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl font-800 mb-12 uppercase tracking-tight">What Our Clients Are Saying</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white/5 p-8 rounded-sm border border-white/10 backdrop-blur-md reveal">
+                    <div class="flex justify-center mb-4 text-yellow-400">★★★★★</div>
+                    <p class="text-gray-300 italic mb-6">"Prodigy did an amazing job clearing out five acres for us. They were professional and the results exceeded our expectations!"</p>
+                    <div class="font-bold text-sm uppercase tracking-widest text-emerald-400">Google Review</div>
+                </div>
+                <div class="bg-white/5 p-8 rounded-sm border border-white/10 backdrop-blur-md reveal">
+                    <div class="flex justify-center mb-4 text-yellow-400">★★★★★</div>
+                    <p class="text-gray-300 italic mb-6">"The best mulching service in the area. Hayden is hands-on and ensures every detail is perfect. Highly recommend!"</p>
+                    <div class="font-bold text-sm uppercase tracking-widest text-emerald-400">Facebook Review</div>
+                </div>
+                <div class="bg-white/5 p-8 rounded-sm border border-white/10 backdrop-blur-md reveal">
+                    <div class="flex justify-center mb-4 text-yellow-400">★★★★★</div>
+                    <p class="text-gray-300 italic mb-6">"Quick response, fair pricing, and they left the property looking better than I could have imagined."</p>
+                    <div class="font-bold text-sm uppercase tracking-widest text-emerald-400">Google Review</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <div class="w-full lg:w-1/2 reveal">
+                    <h2 class="text-4xl font-800 text-emerald-950 mb-6 uppercase">Get A Free Quote</h2>
+                    <p class="text-gray-600 mb-10">Fill out the form below and Hayden or Tim will get back to you shortly to discuss your project and provide a transparent estimate.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-emerald-100 p-3 text-emerald-700">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-emerald-950">Call Us Directly</h4>
+                                <p class="text-gray-600 font-semibold">(601) 467-6632</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-emerald-100 p-3 text-emerald-700">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-emerald-950">Email Us</h4>
+                                <p class="text-gray-600">prodigylandmgmt@yahoo.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-1/2 reveal">
+                    <form class="bg-white p-8 shadow-xl border-t-4 border-emerald-700" id="leadForm">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">Full Name</label>
+                                <input type="text" placeholder="Your Name" class="w-full p-3 border border-gray-200 focus:border-emerald-500 outline-none transition rounded-sm">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" placeholder="(601) 000-0000" class="w-full p-3 border border-gray-200 focus:border-emerald-500 outline-none transition rounded-sm">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Service Needed</label>
+                            <select class="w-full p-3 border border-gray-200 focus:border-emerald-500 outline-none transition rounded-sm">
+                                <option>Forestry Mulching</option>
+                                <option>Tree Removal</option>
+                                <option>Stump Grinding</option>
+                                <option>Dirt Work / Grading</option>
+                                <option>General Land Clearing</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Project Description</label>
+                            <textarea rows="4" placeholder="Tell us about your project..." class="w-full p-3 border border-gray-200 focus:border-emerald-500 outline-none transition rounded-sm"></textarea>
+                        </div>
+                        <button type="submit" class="w-full btn-primary text-white font-bold py-4 transition uppercase tracking-widest">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-12 border-b border-gray-900 pb-12">
+            <div>
+                <img src="https://storage.googleapis.com/msgsndr/bu9sgTrCCAaBYRhv9bY6/media/38f76759-79c1-418a-9e19-bc74f2d4fe43.png" alt="Prodigy Logo" class="h-16 w-auto mb-6">
+                <p class="text-gray-400 text-sm">Founded in 2023. Proudly serving the landowners of South Mississippi from Jackson to the Gulf Coast.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-6 uppercase tracking-wider">Quick Links</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="#services" class="hover:text-emerald-500 transition">Our Services</a></li>
+                    <li><a href="#about" class="hover:text-emerald-500 transition">Our Story</a></li>
+                    <li><a href="#contact" class="hover:text-emerald-500 transition">Get a Quote</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-6 uppercase tracking-wider">Headquarters</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    645 WPA Rd<br>
+                    Sumrall, MS 39482<br><br>
+                    (601) 467-6632
+                </p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 pt-8 text-center text-[10px] text-gray-600 uppercase tracking-[0.2em]">
+            &copy; 2025 Prodigy Land Management LLC. | Clearing the way for your future.
+        </div>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        window.onload = () => {
+            gsap.to('.reveal', {
+                opacity: 1,
+                y: -10,
+                duration: 1,
+                stagger: 0.15,
+                ease: "power3.out"
+            });
+
+            document.querySelectorAll('.reveal').forEach((el) => {
+                gsap.fromTo(el, 
+                    { opacity: 0, y: 20 },
+                    {
+                        opacity: 1,
+                        y: 0,
+                        duration: 1,
+                        ease: "power2.out",
+                        scrollTrigger: {
+                            trigger: el,
+                            start: "top 90%",
+                            toggleActions: "play none none none"
+                        }
+                    }
+                );
+            });
+        };
+
+        document.getElementById('leadForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            btn.innerText = "SENDING...";
+            btn.disabled = true;
+
+            setTimeout(() => {
+                btn.innerText = "MESSAGE SENT!";
+                btn.classList.add('bg-green-600');
+                e.target.reset();
+                
+                const toast = document.createElement('div');
+                toast.className = "fixed bottom-10 right-10 bg-emerald-900 text-white px-8 py-4 shadow-2xl z-[100] border-l-4 border-emerald-400";
+                toast.innerHTML = "<strong>Request Sent!</strong> We'll be in touch soon.";
+                document.body.appendChild(toast);
+                
+                setTimeout(() => {
+                    toast.remove();
+                    btn.innerText = "SUBMIT REQUEST";
+                    btn.disabled = false;
+                    btn.classList.remove('bg-green-600');
+                }, 4000);
+            }, 1200);
+        });
+    </script>
+</body>
+</html>
